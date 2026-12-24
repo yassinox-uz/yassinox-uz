@@ -1,3 +1,120 @@
-# yassinox_uz
-![Top Languages](https://vercel.app)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:5c3508,18:9b5e0b,38:d99a22,55:ffd166,72:e8ad38,88:c88820,100:70420b&height=200&section=header&text=GERALT%20ROGER&fontSize=62&fontColor=fff5dc&fontAlignY=38&desc=ОСНОВАТЕЛЬ%20НОВОГО%20ПОРЯДКА&descSize=16&descColor=ffe0a0&descAlignY=62)
 
+Я — **Геральт Роджер.** Если ты ищешь здесь привычные стандарты, сначала убедись, что готов подвергнуть сомнению всё, на чём они держатся.
+
+> Мир полон решений, которые давно пора пересмотреть, — некоторые из них даже успели стать стандартом. Меня не устраивает, как устроен этот мир, и я намерен внести несколько существенных исправлений.
+
+- Каждый репозиторий — территория, отвоёванная у хаоса.
+- Каждый коммит — государственный переворот, после которого хаос теряет власть.
+- Каждый релиз — как половой акт.
+- Каждый .md — фиксация истины.
+
+> **Порядок — это хаос, которому наконец объяснили задачу.** 
+
+---
+
+## ♞ Контроль 
+
+- Firefox — мой выбор. Я не делегирую собственные границы тем, кто заинтересован в их расширении.
+
+- Microsoft и Google строят лабиринты, а затем приучают обитателей считать стены естественной средой. Инстинкт подчинения они называют удобством. Я предпочитаю видеть природу вещей.
+
+> **Безопасность — условие выживания. Свобода — вопрос ранга.**
+
+---
+
+## ♜ Если ты оказался здесь
+
+- Давай усвоим одну вещь: никто не обязан освобождать тебе место. Мир не интересуется твоим потенциалом, пока ты сам не превратил его в результат. Это закон игры.
+
+- Ты можешь годами копить знания, смотреть на чужие достижения и ждать момента, когда наконец почувствуешь себя готовым. Но готовность не приходит от размышлений. Сначала ты принимаешь решение претендовать на большее, а затем становишься тем, кто способен это большее удержать.
+
+> Мои проекты — не попытка заслужить признание. Это следствие моего выбора.
+
+## ♛ Летопись королевства 
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img
+        src="https://github-readme-stats.vercel.app/api?username=8KOHAN&show_icons=true&include_all_commits=true&hide_border=true&bg_color=120d05&title_color=e5c158&text_color=d6c69b&icon_color=c9a227&card_width=495"
+        width="100%"
+        height="200"
+      />
+    </td>
+    <td width="50%" align="center">
+      <img
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=8KOHAN&layout=compact&hide_border=true&bg_color=120d05&title_color=e5c158&text_color=d6c69b&card_width=495"
+        width="100%"
+        height="200"
+      />
+    </td>
+  </tr>
+</table>
+
+## ♟ Арсенал короля 
+
+<!-- Уровень 1: большие иконки Skill Icons -->
+<p>
+  <!-- Языки программирования и веб -->
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" width="60" height="60" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="60" height="60" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="60" height="60" alt="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="60" height="60" alt="C#" />
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="60" height="60" alt="HTML" />
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" width="60" height="60" alt="CSS" />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="60" height="60" alt="React" />
+
+  <!-- Фреймворки и платформы -->
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="60" height="60" alt="FastAPI" />
+  <img src="https://skillicons.dev/icons?i=django&theme=dark" width="60" height="60" alt="Django" />
+  <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="60" height="60" alt=".NET" />
+
+  <!-- Базы данных и инфраструктура -->
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="60" height="60" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="60" height="60" alt="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="60" height="60" alt="SQLite" />
+
+  <!-- инструменты -->
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="60" height="60" alt="Postman" />
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="60" height="60" alt="Git" />
+</p>
+
+<!-- Уровень 2: готовые бейджи -->
+<p>
+  <!-- AI-инструменты -->
+  <img src="https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff" alt="Claude" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-886FBF?logo=googlegemini&logoColor=fff" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-000?logo=githubcopilot&logoColor=fff" alt="GitHub Copilot" />
+
+  <!-- API и документация -->
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=173647" alt="Swagger" />
+  <img src="https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff" alt="JSON" />
+  <img src="https://img.shields.io/badge/Markdown-000000?logo=markdown&logoColor=white" alt="Markdown" />
+
+  <!-- Базы данных -->
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+
+  <!-- Веб и UI -->
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Firefox-FF7139?logo=firefoxbrowser&logoColor=white" alt="Firefox" />
+
+  <!-- Практики и тестирование -->
+  <img src="https://img.shields.io/badge/Pytest-fff?logo=pytest&logoColor=000" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Solid-2C4F7C?logo=solid&logoColor=fff" alt="SOLID" />
+</p>
+
+<!-- Уровень 3: собственные бейджи Shields.io -->
+<p>
+  <!-- Боты и AI-разработка -->
+  <img src="https://img.shields.io/badge/aiogram-18181B?style=for-the-badge&logo=telegram&logoColor=white" alt="aiogram" />
+
+  <!-- Асинхронность, API и взаимодействие -->
+  <img src="https://img.shields.io/badge/REST%20API-18181B?style=for-the-badge" alt="REST API" />
+
+  <!-- Работа с данными и архитектура -->
+  <img src="https://img.shields.io/badge/SQLAlchemy-18181B?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/FSD-18181B?style=for-the-badge" alt="Feature-Sliced Design" />
+  <img src="https://img.shields.io/badge/OOP-18181B?style=for-the-badge" alt="OOP" />
+</p>
